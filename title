@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Python เบื้องต้น</title>
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --pink-1: #fff0f6;
+    --pink-2: #f8d7ec;
+    --accent: #d8436e;
+    --muted: #6b6b6b;
+    --card-bg: #ffffff;
+  }
+  *{box-sizing:border-box;font-family:"Sarabun",sans-serif}
+  body{
+    margin:0;
+    background:linear-gradient(180deg,var(--pink-1),#ffffff);
+    color:#222;
+    -webkit-font-smoothing:antialiased;
+  }
+  .header{
+    background-image: url('background_soft_py.png'); /* <-- ถ้าใช้ไฟล์พื้นหลัง ให้วางไฟล์นี้ในโฟลเดอร์เดียวกัน */
+    background-size:cover;
+    background-position:center;
+    padding:48px 20px;
+    text-align:left;
+    display:flex;
+    gap:20px;
+    align-items:center;
+  }
+  .logo{
+    width:86px;
+    height:86px;
+    object-fit:contain;
+    margin-left:16px;
+  }
+  .head-text{
+    max-width:900px;
+  }
+  .title{
+    color:var(--accent);
+    font-size:28px;
+    margin:0 0 6px 0;
+    font-weight:700;
+  }
+  .subtitle{
+    margin:0;
+    color:#8a2b4a;
+    font-weight:600;
+  }
+  .desc{
+    margin-top:8px;color:var(--muted);max-width:780px;line-height:1.5;
+  }
+
+  .main{
+    max-width:1100px;margin:26px auto;padding:20px;
+    display:grid;grid-template-columns: 1fr 320px;gap:24px;
+  }
+  .card{
+    background:var(--card-bg);
+    padding:22px;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,0.06);
+  }
+  .units{
+    display:grid;grid-template-columns:repeat(2,1fr);gap:12px;
+  }
+  .unit-btn{
+    display:block;padding:12px 14px;background:#fde6ef;border-radius:10px;color:var(--accent);text-decoration:none;font-weight:600;text-align:center;
+  }
+  .unit-btn:hover{background:#f7bfd7;color:white}
+  .teacher-box{
+    text-align:center;padding:14px;border-radius:10px;
+  }
+  .teacher-photo{
+    width:170px;height:220px;object-fit:cover;border-radius:8px;border:3px solid #fff;
+    box-shadow:0 8px 20px rgba(216,64,110,0.12);
+  }
+  .teacher-name{font-weight:700;margin:12px 0 4px}
+  .teacher-title{color:var(--muted);font-size:0.95em;margin:0 0 8px}
+  .contact{font-size:0.9em;color:#555}
+
+  .footer{
+    max-width:1100px;margin:28px auto;padding:10px 20px;color:var(--muted);font-size:0.95em;text-align:center;
+  }
+
+  /* responsive */
+  @media (max-width:900px){
+    .main{grid-template-columns:1fr; padding:12px}
+    .units{grid-template-columns:1fr}
+    .teacher-photo{width:150px;height:200px}
+  }
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<section class="header">
+  <!-- logo: ถ้าจะใช้ไฟล์ logo.png ให้เก็บไฟล์ใน folder เดียวกันกับ html -->
+  <img src="logo.png" alt="logo" class="logo">
+  <div class="head-text">
+    <h1 class="title">เรียนรู้ Python เบื้องต้น สำหรับนักเรียนชั้นมัธยมศึกษาปีที่ 2</h1>
+    <h3 class="subtitle">ครูสุพันณี อักษร</h3>
+    <p class="desc">เพื่อพัฒนาทักษะการคิดเชิงคำนวณและการเขียนโปรแกรมเบื้องต้นด้วยภาษา Python</p>
+  </div>
+</section>
+
+<!-- Main -->
+<section class="main">
+  <div class="card">
+    <h3>ยินดีต้อนรับ</h3>
+    <p>ยินดีต้อนรับนักเรียนเข้าสู่บทเรียนออนไลน์ วิชาวิทยาการคำนวณ ม.2 ขอให้นักเรียนสนุกกับการเรียนรู้และฝึกเขียนโปรแกรมไปพร้อม ๆ กันนะคะ 💻✨</p>
+
+    <h4 style="margin-top:18px">หน่วยการเรียนรู้</h4>
+    <p style="color:var(--muted)">เลือกหน่วยเพื่อศึกษาและทดลองโค้ดบน Google Colab</p>
+
+    <div class="units" style="margin-top:12px">
+      <!-- แทนที่ href ด้วยลิงก์ Colab ที่จะอัปโหลดลง Drive ของครู -->
+      <a class="unit-btn" href="https://drive.google.com/drive/folders/1b7EbKP5U0HIlEvsIjDkG7UaVC5Lm-eAw?usp=sharing" target="_blank">หน่วยที่ 1: แนะนำ Python</a>
+      <a class="unit-btn" href="https://drive.google.com/drive/folders/1b7EbKP5U0HIlEvsIjDkG7UaVC5Lm-eAw?usp=sharing" target="_blank">หน่วยที่ 2: ตัวแปรและชนิดข้อมูล</a>
+      <a class="unit-btn" href="https://drive.google.com/drive/folders/1b7EbKP5U0HIlEvsIjDkG7UaVC5Lm-eAw?usp=sharing" target="_blank">หน่วยที่ 3: คำสั่งเงื่อนไข</a>
+      <a class="unit-btn" href="https://drive.google.com/drive/folders/1b7EbKP5U0HIlEvsIjDkG7UaVC5Lm-eAw?usp=sharing" target="_blank">หน่วยที่ 4: วนซ้ำ (Loop)</a>
+      <a class="unit-btn" href="https://drive.google.com/drive/folders/1b7EbKP5U0HIlEvsIjDkG7UaVC5Lm-eAw?usp=sharing" target="_blank">หน่วยที่ 5: ฟังก์ชัน</a>
+    </div>
+
+    <div style="margin-top:18px">
+      <a class="unit-btn" style="display:inline-block" href="https://drive.google.com/drive/folders/1b7EbKP5U0HIlEvsIjDkG7UaVC5Lm-eAw?usp=sharing" target="_blank">เปิดใน Google Colab</a>
+    </div>
+
+  </div>
+
+  <aside class="card teacher-box">
+    <!-- teacher_photo.png คือชื่อไฟล์รูปครูในโฟลเดอร์เดียวกับ HTML -->
+    <!-- ถ้าครูใช้ Google Drive ให้เปลี่ยน src เป็น direct link เช่น: https://drive.google.com/uc?export=view&id=FILEID -->
+    <img src="teacher_photo.png" alt="ครูสุพันณี" class="teacher-photo" />
+    <div class="teacher-name">ครูสุพันณี อักษร</div>
+    <div class="teacher-title">ครูชำนาญการพิเศษ<br>กลุ่มสาระการเรียนรู้วิทยาศาสตร์และเทคโนโลยี</div>
+    <div class="contact">📧 <a href="mailto:aksorn@nrws.ac.th">aksorn@nrws.ac.th</a></div>
+  </aside>
+</section>
+
+<section class="footer">
+  โรงเรียนนครระยองวิทยาคม (วัดโขดใต้) • เรียนรู้ Python เบื้องต้น
+  <div style="margin-top:8px;color:#777">เริ่มต้นเขียนโปรแกรมไปด้วยกันนะคะ 🐍💻</div>
+</section>
+
+</body>
+</html>
